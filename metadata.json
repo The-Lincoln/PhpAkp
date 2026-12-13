@@ -1,7 +1,6 @@
 {
-  "name": "DroidClean OSINT - Mobile Storage Cleaner & Intelligence",
-  "description": "Android mobile storage cleaner with SQLite logging, OSINT file intelligence, APK threat scanner, and Cordova/Capacitor architecture workbench.",
+  "name": "DroidClean OSINT",
+  "description": "Android mobile storage cleaner with SQLite logging, OSINT file intelligence, APK threat scanner, and architecture workbench.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
-

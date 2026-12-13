@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">DroidClean OSINT</string>
+    <string name="app_subtitle">Mobile Storage Cleaner &amp; Intelligence</string>
+    <string name="nav_cleaner">Cleaner</string>
+    <string name="nav_webview">WebView</string>
+    <string name="nav_osint">OSINT Lab</string>
+    <string name="nav_sqlite">SQLite</string>
+    <string name="nav_source">Source</string>
+    <string name="action_reset_storage">Reset Storage</string>
+    <string name="action_rescan">Re-Scan</string>
+    <string name="action_clean_all">Clean All</string>
+    <string name="action_analyze_storage">ANALYZE STORAGE</string>
+    <string name="action_query_virustotal">Query VirusTotal</string>
+    <string name="action_execute_sql">Execute SQL</string>
+    <string name="threat_modal_title">OSINT Threat Detected</string>
+    <string name="threat_modal_subtitle">User confirmation required before purge</string>
+    <string name="threat_modal_cancel">Cancel &amp; Keep</string>
+    <string name="threat_modal_confirm">Confirm Deletion</string>
+    <string name="copy_hash">Copy Hash</string>
+    <string name="copied_hash">Copied</string>
+</resources>
